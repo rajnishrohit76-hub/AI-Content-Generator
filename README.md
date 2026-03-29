@@ -209,7 +209,7 @@ Make sure to add your `VITE_API_BASE_URL` as an environment variable in your Ver
 
 ## 📄 License
 
-This project is licensed under the **MIT License** — see the [LICENSE](../LICENSE) file for details.
+This project is licensed under the **MIT License** — see the [LICENSE](../LICENSE) file for details..
 
 ---
 
